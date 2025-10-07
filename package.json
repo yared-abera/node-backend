@@ -1,0 +1,24 @@
+{
+  "name": "nodecourse",
+  "version": "1.0.0",
+  "description": "\"it made for practice nodejs deeply\"",
+  "homepage": "https://github.com/yared-abera/node-backend#readme",
+  "bugs": {
+    "url": "https://github.com/yared-abera/node-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yared-abera/node-backend.git"
+  },
+  "license": "ISC",
+  "author": "yared abera",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "path": "^0.12.7"
+  }
+}
